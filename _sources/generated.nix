@@ -130,13 +130,13 @@
   };
   qbittorrent-enhanced = {
     pname = "qbittorrent-enhanced";
-    version = "release-5.2.4.10";
+    version = "release-5.3.1.10";
     src = fetchFromGitHub {
       owner = "c0re100";
       repo = "qBittorrent-Enhanced-Edition";
-      rev = "release-5.2.4.10";
+      rev = "release-5.3.1.10";
       fetchSubmodules = false;
-      sha256 = "sha256-3eGwURv0kGcuAzUUTaMkplXXgKgi1C/0qcutt3l8mxA=";
+      sha256 = "sha256-vq9Ph8twVvC51mYP2cObw/m/2q6zCB1I9JRWlY7I9fA=";
     };
   };
 }

@@ -229,11 +229,11 @@
             "name": null,
             "owner": "c0re100",
             "repo": "qBittorrent-Enhanced-Edition",
-            "rev": "release-5.2.4.10",
-            "sha256": "sha256-3eGwURv0kGcuAzUUTaMkplXXgKgi1C/0qcutt3l8mxA=",
+            "rev": "release-5.3.1.10",
+            "sha256": "sha256-vq9Ph8twVvC51mYP2cObw/m/2q6zCB1I9JRWlY7I9fA=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "release-5.2.4.10"
+        "version": "release-5.3.1.10"
     }
 }
