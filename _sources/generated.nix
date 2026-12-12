@@ -35,10 +35,10 @@
   };
   fcitx5-pinyin-moegirl = {
     pname = "fcitx5-pinyin-moegirl";
-    version = "20261024";
+    version = "20261211";
     src = fetchurl {
-      url = "https://github.com/outloudvi/mw2fcitx/releases/download/20261024/moegirl.dict";
-      sha256 = "sha256-eqSevanmzjfZNLtH0zOX7jWNtaH4wNFBwTrXZSZpmrs=";
+      url = "https://github.com/outloudvi/mw2fcitx/releases/download/20261211/moegirl.dict";
+      sha256 = "sha256-aeh1Zxry5ef6ttC6b3xC8Y+PjJQFGmgFGevgmIkzavw=";
     };
   };
   fcitx5-pinyin-zhwiki = {
