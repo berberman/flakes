@@ -122,10 +122,10 @@
   };
   pypinyin = {
     pname = "pypinyin";
-    version = "0.55.0";
+    version = "0.56.0";
     src = fetchurl {
-      url = "https://pypi.org/packages/source/p/pypinyin/pypinyin-0.55.0.tar.gz";
-      sha256 = "sha256-tXEbOgxvduZ0COxrLjxJh6OoBrfFKAdufHuG/PDqpms=";
+      url = "https://pypi.org/packages/source/p/pypinyin/pypinyin-0.56.0.tar.gz";
+      sha256 = "sha256-d3cC7dtR2mSzKHLCFpDfSMv72swfC7V0iB9Ylijnmmc=";
     };
   };
   qbittorrent-enhanced = {

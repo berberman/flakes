@@ -209,11 +209,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-tXEbOgxvduZ0COxrLjxJh6OoBrfFKAdufHuG/PDqpms=",
+            "sha256": "sha256-d3cC7dtR2mSzKHLCFpDfSMv72swfC7V0iB9Ylijnmmc=",
             "type": "url",
-            "url": "https://pypi.org/packages/source/p/pypinyin/pypinyin-0.55.0.tar.gz"
+            "url": "https://pypi.org/packages/source/p/pypinyin/pypinyin-0.56.0.tar.gz"
         },
-        "version": "0.55.0"
+        "version": "0.56.0"
     },
     "qbittorrent-enhanced": {
         "cargoLock": null,
