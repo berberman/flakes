@@ -83,10 +83,10 @@
   };
   feeluown-qqmusic = {
     pname = "feeluown-qqmusic";
-    version = "1.0.16";
+    version = "1.0.17";
     src = fetchurl {
-      url = "https://pypi.org/packages/source/f/fuo_qqmusic/fuo_qqmusic-1.0.16.tar.gz";
-      sha256 = "sha256-oj3g9XYdXTaptFojCL/hPPXNf60L1eUX7bXruYYETyc=";
+      url = "https://pypi.org/packages/source/f/fuo_qqmusic/fuo_qqmusic-1.0.17.tar.gz";
+      sha256 = "sha256-lqTIKubUQReQ4WcpEKKeS6iCzWoRXxtpJp4B7zQbqls=";
     };
   };
   feeluown-ytmusic = {

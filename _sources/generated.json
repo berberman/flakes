@@ -149,11 +149,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-oj3g9XYdXTaptFojCL/hPPXNf60L1eUX7bXruYYETyc=",
+            "sha256": "sha256-lqTIKubUQReQ4WcpEKKeS6iCzWoRXxtpJp4B7zQbqls=",
             "type": "url",
-            "url": "https://pypi.org/packages/source/f/fuo_qqmusic/fuo_qqmusic-1.0.16.tar.gz"
+            "url": "https://pypi.org/packages/source/f/fuo_qqmusic/fuo_qqmusic-1.0.17.tar.gz"
         },
-        "version": "1.0.16"
+        "version": "1.0.17"
     },
     "feeluown-ytmusic": {
         "cargoLock": null,
